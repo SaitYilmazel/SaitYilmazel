@@ -1,67 +1,84 @@
-
-
-<img src="header.svg">
-<h1 align="center">
-    <img  src="https://readme-typing-svg.herokuapp.com?font=Arial+black&color=%2336BCF7&size=30&center=true&vCenter=true&lines=Hello+There!+%F0%9F%91%8B;I'm+Sait;Nice+to+meet+you!">
-</h1>
-<br>
-
-- 🛠 I'm currently working with React Native, TypeScript, etc.
-- 🚀 I'm currently Mobile Developer(React Native).
-- 💡 Enthusiastic and dynamic software developer with a demonstrated working and never ending passion.
-- 💬 Ask me about anything here! I am happy to help.
-- 📫 How to reach me: saityilmazel@gmail.com
-
-<h2 align="center"><img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30px" alt="Git"/>&nbsp;Stats</h2>
-<br>
-
-<p align="center"><img width=450 src="https://github-readme-stats.vercel.app/api?username=SaitYilmazel&border_color=36BCF7&theme=react" alt="SaitYilmazel"  /></p>
-<p align="center"><img width=450 src="https://github-readme-stats.vercel.app/api/top-langs?username=SaitYilmazel&show_icons=true&locale=en&layout=compact&border_color=36BCF7&theme=react" alt="SaitYilmazel" /></p>
-<p align="center"><img width="450" src="https://github-readme-streak-stats.herokuapp.com/?user=SaitYilmazel&border=36BCF7&theme=react" alt="SaitYilmazel"  /></p>
-
-## 🛠️ My Skills
-
-<p align="left"> 
-<a href="https://reactnative.dev/" target="_blank"><img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white"></a>
-<a href="https://www.typescriptlang.org" target="_blank"><img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"></a>
-<a href="https://www.javascript.com/" target="_blank"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"></a>
-<a href="https://firebase.google.com/" target="_blank"><img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase"></a>
-<a href="https://redux.js.org/" target="_blank"><img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"></a>
-<a href="https://developer.android.com/" target="_blank"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
-<a href="https://www.w3schools.com/html/" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></a>
-<a href="https://www.w3schools.com/css/" target="_blank"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></a>
-<a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"></a>
-<a href="https://github.com" target="_blank"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.figma.com/" target="_blank"><img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"></a>
-<a href="https://developer.android.com/studio" target="_blank"><img src="https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android studio&logoColor=white"></a>
-<a href="https://code.visualstudio.com/" target="_blank"><img src="https://img.shields.io/badge/VSCode-22335F?style=for-the-badge&logo=visualstudio&logoColor=white"></a>
-<a href="https://developer.apple.com/xcode/" target="_blank"><img src="https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white"></a>
-<a href="https://yarnpkg.com/" target="_blank"><img src="https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white"></a>
+<p align="center">
+  <img src="header.svg" alt="Sait Yılmazel, React Native Developer" width="100%" />
 </p>
 
-<br>
-<h2 align="center">📳 Contate-me 📳</h2>
-<br>
+<p align="center">
+  <a href="https://saityilmazel.github.io/resume/"><img src="https://img.shields.io/badge/Resume-PDF-8b7cf6?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/sait-yilmazel/"><img src="https://img.shields.io/badge/LinkedIn-sait--yilmazel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:saityilmazel@gmail.com"><img src="https://img.shields.io/badge/Email-saityilmazel%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/SaitYILMAZEL"><img src="https://img.shields.io/badge/X-SaitYILMAZEL-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
-<div>
-    <p align="center">
-        <a href="https://www.linkedin.com/in/sait-yılmazel-518b33181/" target="_blank">
-            <img height="28" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-        </a> 
-        <a href="mailto:saityilmazel@gmail.com">
-            <img height="28"  src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-        </a>
-        <a href="https://www.instagram.com/saityilmazel/" target="_blank">
-            <img height="28" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-        </a>
-        <a href="https://twitter.com/SaitYILMAZEL" target="_blank">
-            <img height="28" src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" target="_blank">
-        </a> 
-        <a href="mailto: saityilmazel@gmail.com" target="_blank">
-            <img height="28" src="https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" target="_blank">
-        </a> 
-    </p>
-</div><br>
+<br />
 
-<h2 align="center"> <img width="50" src="https://media.giphy.com/media/QaMcXSekUWx7aogAUr/giphy.gif"/>Git Profile Trophies</h2><br>
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=SaitYilmazel&theme=gruvbox" />
+## 👋 About
+
+I build mobile apps with React Native. For the past two years I've been working at **[Wavera](https://wavera.co)** on **Fomo**, a social app where people share posts, chat with AI characters and go live in front of an AI audience. I joined in the project's first weeks and have worked across most of the app since.
+
+<br />
+
+## 🧰 Tech Stack
+
+<table>
+  <tr>
+    <td align="left"><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+      <img src="https://img.shields.io/badge/Expo_Router-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo Router" />
+      <img src="https://img.shields.io/badge/React_Navigation-6B52AE?style=flat-square&logo=react&logoColor=white" alt="React Navigation" />
+      <img src="https://img.shields.io/badge/Unistyles-1E293B?style=flat-square" alt="Unistyles" />
+      <img src="https://img.shields.io/badge/FlashList-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="FlashList" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Reanimated-6B52AE?style=flat-square&logo=react&logoColor=white" alt="Reanimated" />
+      <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+      <img src="https://img.shields.io/badge/Orval-1F2937?style=flat-square&logo=openapiinitiative&logoColor=white" alt="Orval" />
+      <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+      <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
+      <img src="https://img.shields.io/badge/MobX-FF9955?style=flat-square&logo=mobx&logoColor=white" alt="MobX" />
+      <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
+      <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" />
+      <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+      <img src="https://img.shields.io/badge/MMKV-1F2937?style=flat-square" alt="MMKV" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Product</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/RevenueCat-F25A5A?style=flat-square&logo=revenuecat&logoColor=white" alt="RevenueCat" />
+      <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
+      <img src="https://img.shields.io/badge/AppsFlyer-0068FF?style=flat-square" alt="AppsFlyer" />
+      <img src="https://img.shields.io/badge/Microsoft_Clarity-0078D4?style=flat-square" alt="Microsoft Clarity" />
+      <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" />
+      <img src="https://img.shields.io/badge/OneSignal-E54B4D?style=flat-square" alt="OneSignal" />
+      <img src="https://img.shields.io/badge/react--native--iap-20232A?style=flat-square&logo=apple&logoColor=white" alt="react-native-iap" />
+      <img src="https://img.shields.io/badge/Google_AdMob-EA4335?style=flat-square&logo=googleadmob&logoColor=white" alt="Google AdMob" />
+      <img src="https://img.shields.io/badge/AppLovin_MAX-0A1F44?style=flat-square" alt="AppLovin MAX" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Tooling</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/EAS-000020?style=flat-square&logo=expo&logoColor=white" alt="EAS" />
+      <img src="https://img.shields.io/badge/TestFlight-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="TestFlight" />
+      <img src="https://img.shields.io/badge/Firebase_App_Distribution-FFA000?style=flat-square&logo=firebase&logoColor=white" alt="Firebase App Distribution" />
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+      <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" />
+      <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket" />
+      <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+      <img src="https://img.shields.io/badge/Prettier-1A2B34?style=flat-square&logo=prettier&logoColor=F7B93E" alt="Prettier" />
+      <img src="https://img.shields.io/badge/Husky-42B983?style=flat-square" alt="Husky" />
+    </td>
+  </tr>
+</table>

@@ -1,54 +1,275 @@
-<svg width="1440" height="320" viewbox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <defs>
-    <style type="text/css">
-      .wave {
-        animation: wave 8s linear infinite;
-      }
-
-      .wave1 {
-        animation: wave1 10s linear infinite;
-      }
-
-      .wave2 {
-        animation: wave2 12s linear infinite;
-      }
-
-      @keyframes wave {
-        0% {
-          transform: translateX(0%);
-        }
-
-        100% {
-          transform: translateX(100%);
-        }
-      }
-
-      @keyframes wave1 {
-        0% {
-          transform: scaleY(1.2) translateX(0%);
-        }
-
-        100% {
-          transform: scaleY(1.2) translateX(100%);
-        }
-      }
-
-      @keyframes wave2 {
-        0% {
-          transform: scaleY(.8) translateX(0%);
-        }
-
-        100% {
-          transform: scaleY(.8) translateX(100%);
-        }
-      }
-    </style>
-    <path id='sineWave' fill="#0099ff" fill-opacity="0.2" d="M0,160 C320,300,420,300,740,160 C1060,20,1120,20,1440,160 V0 H0" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f" />
+      <stop offset="1" stop-color="#141a33" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#61dafb" />
+      <stop offset="0.55" stop-color="#8b7cf6" />
+      <stop offset="1" stop-color="#f472b6" />
+    </linearGradient>
+    <linearGradient id="phone-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a4266" />
+      <stop offset="1" stop-color="#1c2138" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.045" />
+    </pattern>
+    <radialGradient id="grid-fade" cx="0.3" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#fff" stop-opacity="1" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="1200" height="340" fill="url(#grid-fade)" />
+    </mask>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="50" />
+    </filter>
+    <clipPath id="card">
+      <rect width="1200" height="340" rx="22" />
+    </clipPath>
+    <clipPath id="screen">
+      <rect x="926" y="56" width="188" height="320" rx="26" />
+    </clipPath>
+    <linearGradient id="accent-v" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#8b7cf6" />
+      <stop offset="1" stop-color="#61dafb" />
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#61dafb" stop-opacity="0.75" />
+      <stop offset="1" stop-color="#8b7cf6" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="live-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1f5e" />
+      <stop offset="1" stop-color="#5a2466" />
+    </linearGradient>
+    <clipPath id="photo-clip">
+      <rect x="944" y="156" width="152" height="96" rx="10" />
+    </clipPath>
+    <path id="heart" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
   </defs>
-  <use class="wave" href="#sineWave" />
-  <use class="wave" x="-100%" href="#sineWave" />
-  <use class="wave1" href="#sineWave" />
-  <use class="wave1" x="-100%" href="#sineWave" />
-  <use class="wave2" href="#sineWave" />
-  <use class="wave2" x="-100%" href="#sineWave" />
+
+  <style>
+    .blob-a { animation: drift-a 14s ease-in-out infinite; }
+    .blob-b { animation: drift-b 18s ease-in-out infinite; }
+    .blob-c { animation: drift-c 16s ease-in-out infinite; }
+    @keyframes drift-a { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(60px, 30px); } }
+    @keyframes drift-b { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-50px, -25px); } }
+    @keyframes drift-c { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(30px, -35px); } }
+
+    .intro { opacity: 0; animation: rise 0.9s ease-out forwards; }
+    .intro-2 { animation-delay: 0.15s; }
+    .intro-3 { animation-delay: 0.3s; }
+    .intro-4 { animation-delay: 0.45s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+    .tagline { opacity: 0; animation: cycle 12s ease-in-out infinite; }
+    .tagline-2 { animation-delay: 4s; }
+    .tagline-3 { animation-delay: 8s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(10px); }
+      5%, 28% { opacity: 1; transform: translateY(0); }
+      33%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+
+    .phone { animation: hover 6s ease-in-out infinite; }
+    @keyframes hover { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+
+    /* Screens: feed -> live -> analytics, 12s loop */
+    .scene { opacity: 0; animation: 12s ease-in-out infinite; }
+    .scene-feed { animation-name: scene-feed; }
+    .scene-live { animation-name: scene-live; }
+    .scene-stats { animation-name: scene-stats; }
+    @keyframes scene-feed {
+      0%, 28% { opacity: 1; transform: translateX(0); }
+      33%, 94% { opacity: 0; transform: translateX(-30px); }
+      95% { opacity: 0; transform: translateX(30px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes scene-live {
+      0%, 28% { opacity: 0; transform: translateX(30px); }
+      33%, 61% { opacity: 1; transform: translateX(0); }
+      66%, 100% { opacity: 0; transform: translateX(-30px); }
+    }
+    @keyframes scene-stats {
+      0%, 61% { opacity: 0; transform: translateX(30px); }
+      66%, 94% { opacity: 1; transform: translateX(0); }
+      99%, 100% { opacity: 0; transform: translateX(-30px); }
+    }
+
+    .tab-indicator { animation: tab 12s ease-in-out infinite; }
+    @keyframes tab {
+      0%, 28% { transform: translateX(0); }
+      33%, 61% { transform: translateX(50px); }
+      66%, 94% { transform: translateX(100px); }
+      99%, 100% { transform: translateX(0); }
+    }
+
+    /* Feed: double-tap heart */
+    .like-pop { transform-box: fill-box; transform-origin: center; animation: like-pop 12s ease-out infinite; }
+    @keyframes like-pop {
+      0%, 8% { opacity: 0; transform: scale(0); }
+      12% { opacity: 1; transform: scale(1.25); }
+      15%, 22% { opacity: 1; transform: scale(1); }
+      27%, 100% { opacity: 0; transform: scale(1); }
+    }
+    .like-icon { animation: like-icon 12s steps(1) infinite; }
+    @keyframes like-icon { 0% { fill: #2a3360; } 12% { fill: #f472b6; } 33% { fill: #2a3360; } }
+
+    /* Live: floating reactions */
+    .reaction { opacity: 0; transform-box: fill-box; transform-origin: center; animation: float-up 3s ease-out infinite; }
+    .reaction-2 { animation-delay: 0.6s; }
+    .reaction-3 { animation-delay: 1.2s; }
+    .reaction-4 { animation-delay: 1.8s; }
+    .reaction-5 { animation-delay: 2.4s; }
+    @keyframes float-up {
+      0% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+      15% { opacity: 1; transform: translate(-4px, -20px) scale(1); }
+      100% { opacity: 0; transform: translate(6px, -130px) scale(0.9); }
+    }
+
+    /* Analytics: bars and trend line */
+    .bar { transform-box: fill-box; transform-origin: bottom; animation: grow 12s ease-out infinite; }
+    .bar-2 { animation-delay: 0.08s; }
+    .bar-3 { animation-delay: 0.16s; }
+    .bar-4 { animation-delay: 0.24s; }
+    .bar-5 { animation-delay: 0.32s; }
+    .bar-6 { animation-delay: 0.4s; }
+    .bar-7 { animation-delay: 0.48s; }
+    @keyframes grow {
+      0%, 64% { transform: scaleY(0.05); }
+      73%, 96% { transform: scaleY(1); }
+      100% { transform: scaleY(0.05); }
+    }
+    .trend { stroke-dasharray: 200; animation: draw 12s ease-out infinite; }
+    @keyframes draw {
+      0%, 64% { stroke-dashoffset: 200; }
+      80%, 96% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 200; }
+    }
+
+    .live { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)" />
+    <rect width="1200" height="340" fill="url(#grid)" mask="url(#grid-mask)" />
+
+    <g filter="url(#blur)" opacity="0.55">
+      <circle class="blob-a" cx="180" cy="60" r="120" fill="#61dafb" opacity="0.5" />
+      <circle class="blob-b" cx="760" cy="300" r="140" fill="#8b7cf6" opacity="0.55" />
+      <circle class="blob-c" cx="1060" cy="40" r="110" fill="#f472b6" opacity="0.45" />
+    </g>
+
+    <g transform="translate(72 0)">
+      <text class="intro" x="0" y="104" font-size="15" font-weight="600" letter-spacing="4" fill="#61dafb">HELLO, I'M</text>
+      <text class="intro intro-2" x="0" y="168" font-size="62" font-weight="800" fill="#ffffff" letter-spacing="-1">Sait Yılmazel</text>
+      <text class="intro intro-3" x="2" y="212" font-size="28" font-weight="700" fill="url(#accent)">React Native Developer</text>
+
+      <g font-size="18" fill="#a3acc9">
+        <text class="tagline" x="2" y="256">Building iOS and Android apps with Expo and TypeScript.</text>
+        <text class="tagline tagline-2" x="2" y="256">Turning designs into smooth, polished mobile UI.</text>
+        <text class="tagline tagline-3" x="2" y="256">Shipping releases to the App Store and Google Play.</text>
+      </g>
+
+      <g class="intro intro-4" font-size="13" fill="#7d86a6">
+        <circle class="live" cx="6" cy="294" r="4" fill="#34d399" />
+        <text x="18" y="298">Izmir, Turkey</text>
+      </g>
+    </g>
+
+    <g class="phone">
+      <rect x="914" y="44" width="212" height="344" rx="36" fill="url(#phone-edge)" />
+      <rect x="926" y="56" width="188" height="320" rx="26" fill="#0d1224" />
+
+      <g clip-path="url(#screen)">
+        <!-- Status bar -->
+        <rect x="992" y="64" width="56" height="14" rx="7" fill="#05070f" />
+        <rect x="942" y="68" width="22" height="6" rx="3" fill="#6b7493" />
+        <rect x="1078" y="68" width="10" height="6" rx="2" fill="#6b7493" />
+        <rect x="1092" y="67" width="14" height="8" rx="2.5" fill="none" stroke="#6b7493" stroke-width="1.2" />
+        <rect x="1094" y="69" width="8" height="4" rx="1" fill="#34d399" />
+
+        <!-- Screen 1: feed -->
+        <g class="scene scene-feed">
+          <g fill="#1f2747" stroke="url(#accent)" stroke-width="2">
+            <circle cx="948" cy="100" r="11" />
+            <circle cx="980" cy="100" r="11" />
+            <circle cx="1012" cy="100" r="11" />
+            <circle cx="1044" cy="100" r="11" />
+            <circle cx="1076" cy="100" r="11" />
+            <circle cx="1108" cy="100" r="11" />
+          </g>
+          <rect x="936" y="122" width="168" height="162" rx="14" fill="#151c36" />
+          <circle cx="952" cy="140" r="8" fill="url(#accent)" />
+          <rect x="966" y="134" width="60" height="6" rx="3" fill="#2a3360" />
+          <rect x="966" y="144" width="38" height="5" rx="2.5" fill="#222a4a" />
+          <g clip-path="url(#photo-clip)">
+            <rect x="944" y="156" width="152" height="96" fill="url(#photo)" />
+            <circle cx="1070" cy="178" r="9" fill="#ffffff" opacity="0.65" />
+            <polygon points="944,252 984,204 1012,230 1048,188 1096,252" fill="#0d1224" opacity="0.4" />
+          </g>
+          <g transform="translate(1002 186) scale(1.5)"><use href="#heart" class="like-pop" fill="#ffffff" /></g>
+          <g transform="translate(946 260) scale(0.55)"><use href="#heart" class="like-icon" fill="#2a3360" /></g>
+          <circle cx="972" cy="267" r="5" fill="#2a3360" />
+          <circle cx="988" cy="267" r="5" fill="#2a3360" />
+          <rect x="1040" y="264" width="56" height="6" rx="3" fill="#222a4a" />
+        </g>
+
+        <!-- Screen 2: live stream -->
+        <g class="scene scene-live">
+          <rect x="926" y="84" width="188" height="214" fill="url(#live-bg)" />
+          <circle cx="1020" cy="164" r="28" fill="#ffffff" opacity="0.14" />
+          <ellipse cx="1020" cy="256" rx="60" ry="50" fill="#ffffff" opacity="0.1" />
+          <rect x="938" y="94" width="40" height="16" rx="8" fill="#ef4444" />
+          <circle class="live" cx="948" cy="102" r="3" fill="#ffffff" />
+          <rect x="955" y="99.5" width="16" height="5" rx="2.5" fill="#ffffff" opacity="0.9" />
+          <rect x="984" y="94" width="34" height="16" rx="8" fill="#000000" opacity="0.35" />
+          <circle cx="994" cy="102" r="3" fill="#dbe2ff" />
+          <rect x="1000" y="99.5" width="12" height="5" rx="2.5" fill="#dbe2ff" opacity="0.8" />
+          <rect x="938" y="226" width="72" height="14" rx="7" fill="#000000" opacity="0.3" />
+          <rect x="938" y="246" width="96" height="14" rx="7" fill="#000000" opacity="0.3" />
+          <rect x="938" y="266" width="60" height="14" rx="7" fill="#000000" opacity="0.3" />
+          <g transform="translate(1078 262) scale(0.8)"><use href="#heart" class="reaction" fill="#f472b6" /></g>
+          <g transform="translate(1088 262) scale(0.7)"><use href="#heart" class="reaction reaction-2" fill="#61dafb" /></g>
+          <g transform="translate(1074 262) scale(0.75)"><use href="#heart" class="reaction reaction-3" fill="#ffffff" /></g>
+          <g transform="translate(1090 262) scale(0.8)"><use href="#heart" class="reaction reaction-4" fill="#8b7cf6" /></g>
+          <g transform="translate(1080 262) scale(0.65)"><use href="#heart" class="reaction reaction-5" fill="#f472b6" /></g>
+        </g>
+
+        <!-- Screen 3: analytics -->
+        <g class="scene scene-stats">
+          <rect x="938" y="94" width="70" height="8" rx="4" fill="#2a3360" />
+          <rect x="936" y="110" width="168" height="56" rx="12" fill="#151c36" />
+          <rect x="948" y="122" width="56" height="12" rx="4" fill="#dbe2ff" opacity="0.9" />
+          <rect x="1052" y="121" width="40" height="14" rx="7" fill="#34d399" opacity="0.18" />
+          <path d="M1062 131 l4 -5 l4 5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="1074" y="126" width="12" height="4" rx="2" fill="#34d399" />
+          <path class="trend" d="M948 160 L966 157 L984 158 L1002 153 L1020 154 L1038 148 L1056 149 L1074 144 L1092 140" fill="none" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="936" y="174" width="168" height="110" rx="12" fill="#151c36" />
+          <rect class="bar bar-1" x="948" y="238" width="13" height="34" rx="4" fill="url(#accent-v)" />
+          <rect class="bar bar-2" x="969" y="220" width="13" height="52" rx="4" fill="url(#accent-v)" />
+          <rect class="bar bar-3" x="990" y="232" width="13" height="40" rx="4" fill="url(#accent-v)" />
+          <rect class="bar bar-4" x="1011" y="206" width="13" height="66" rx="4" fill="url(#accent-v)" />
+          <rect class="bar bar-5" x="1032" y="214" width="13" height="58" rx="4" fill="url(#accent-v)" />
+          <rect class="bar bar-6" x="1053" y="192" width="13" height="80" rx="4" fill="url(#accent-v)" />
+          <rect class="bar bar-7" x="1074" y="180" width="13" height="92" rx="4" fill="url(#accent-v)" />
+        </g>
+
+        <!-- Tab bar -->
+        <rect x="926" y="294" width="188" height="60" fill="#111731" />
+        <rect class="tab-indicator" x="953" y="301" width="34" height="22" rx="11" fill="#8b7cf6" opacity="0.28" />
+        <rect x="964" y="306" width="12" height="12" rx="3" fill="#dbe2ff" />
+        <circle cx="1020" cy="312" r="6.5" fill="none" stroke="#dbe2ff" stroke-width="2" />
+        <circle cx="1020" cy="312" r="2.5" fill="#ef4444" />
+        <rect x="1063" y="311" width="3.5" height="7" rx="1.5" fill="#dbe2ff" />
+        <rect x="1068.5" y="307" width="3.5" height="11" rx="1.5" fill="#dbe2ff" />
+        <rect x="1074" y="304" width="3.5" height="14" rx="1.5" fill="#dbe2ff" />
+      </g>
+    </g>
+
+    <rect width="1200" height="340" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.08" />
+  </g>
 </svg>
